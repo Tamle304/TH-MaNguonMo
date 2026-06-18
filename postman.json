@@ -1,0 +1,232 @@
+{
+  "info": {
+    "_postman_id": "31d325c1-9bf5-48f5-b23f-4afc253b4acc",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52815897",
+    "_collection_link": "https://go.postman.co/collection/52815897-31d325c1-9bf5-48f5-b23f-4afc253b4acc?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8080/index.php?url=AuthApi/login",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"user@gmail.com\",\r\n    \"password\": \"1234567\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/index.php?url=AuthApi/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "url",
+              "value": "AuthApi/login"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/index.php?url=AuthApi/login",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"admin@gmail.com\",\r\n    \"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/index.php?url=AuthApi/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "url",
+              "value": "AuthApi/login"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "xem danh sách sản phẩm",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/index.php?url=ProductApi/index",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "url",
+              "value": "ProductApi/index"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "xem chi tiết 1 sản phẩm",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/index.php?url=ProductApi/show/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "url",
+              "value": "ProductApi/show/1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "thêm 1 sản phẩm",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJTaG9wVGVjaCIsImlhdCI6MTc4MTY2NzQxMywiZXhwIjoxNzgxNzUzODEzLCJ1c2VyIjp7ImlkIjoxLCJuYW1lIjoiQWRtaW5pc3RyYXRvciIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIn19.mzez2UkRKlHmfUHVyylL58O1kL2iCwWKt84z_utRmbw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Tai nghe Sony WH-1000XM5\",\r\n    \"description\": \"Tai nghe chống ồn cao cấp, âm thanh sống động.\",\r\n    \"price\": 8500000,\r\n    \"category_id\": 3,\r\n    \"image\": \"sony-wh1000xm5.jpg\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/index.php?url=ProductApi/store",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "url",
+              "value": "ProductApi/store"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "profile",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJTaG9wVGVjaCIsImlhdCI6MTc4MTY2NzQxMywiZXhwIjoxNzgxNzUzODEzLCJ1c2VyIjp7ImlkIjoxLCJuYW1lIjoiQWRtaW5pc3RyYXRvciIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicm9sZSI6ImFkbWluIn19.mzez2UkRKlHmfUHVyylL58O1kL2iCwWKt84z_utRmbw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/index.php?url=AuthApi/me",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "url",
+              "value": "AuthApi/me"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
